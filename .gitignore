@@ -1,0 +1,27 @@
+# ambientes / segredos
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# dados e artefatos
+data/raw/
+data/processed/
+data/*.duckdb
+data/*.duckdb.wal
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# notas pessoais (rascunhos de defesa, anotações de estudo)
+docs/explicacao_parte*.md
+NOTES.md
+MEMORY.md
+.claude/
+.duckdb/
